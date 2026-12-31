@@ -7,7 +7,7 @@
 
 İşletmelerin ürün, stok, müşteri, firma, personel, fatura ve gider kayıtlarını tek uygulamadan yönetmesini sağlayan Windows masaüstü programı.
 
-> Bu projeyi Murat Yücedağ'ın C# eğitimini takip ederek geliştirdim.
+> Bu projeyi Murat Yücedağ'ın Udemy'de bulunan C# ile DevExpress'de SQL Tabanlı Ticari Otomasyon takip ederek geliştirdim.
 
 ## 📑 İçindekiler
 
